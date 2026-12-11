@@ -31,6 +31,7 @@
 
 * [Gumroad Plan Calculator](http://gumroadplancalculator.yingjiehu.com/) | [Code](https://github.com/huyingjie/gumroad-plan-calculator)
 * [Cloud Hosting Calculator](http://jagermesh.github.io/cloudhostingcalculator/) | [Code](https://github.com/jagermesh/cloudhostingcalculator#cloud-hosting-calculator)
+* [Gaming PC Hosting Electricity Calculator](https://vexioagency.github.io/pc-hosting-costs/) - Estimate electricity costs and the paid hours needed to cover them when renting out a spare gaming PC.
 
 ## <a id="Tax"></a>Tax
 
