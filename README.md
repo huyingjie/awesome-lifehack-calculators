@@ -45,6 +45,8 @@
 * [Bedtime Calculator](http://sleepyti.me/) | [Code](https://github.com/davidshaw/sleepyti.me) - Count backwards in sleep cycles from the time you need to wake up
 *  [Metro Card Calculator](http://ianmcnally.github.io/farely/) | [Code](https://github.com/ianmcnally/farely)
 
+- [Health Vietnam Clinical Calculators](https://healthvietnam.com/en/tools) - 16 free, browser-private health and clinical calculators (WHO Asia-Pacific BMI & TDEE, protein, macro split, HbA1c, lipid panel, blood pressure, CKD-EPI 2021 eGFR, FIB-4, sleep cycles, and more).
+
 ## <a id="Games"></a>Games
 
 * [Damage Calculator for Pokemon cartridge battles, Gen 1-7](https://pokemonshowdown.com/damagecalc/) | [Code](https://github.com/Zarel/honko-damagecalc)
